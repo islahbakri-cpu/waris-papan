@@ -1,0 +1,16 @@
+{
+  "name": "Waris Papan: pantau projek dan tunai",
+  "short_name": "Waris Papan",
+  "description": "Pantau projek, jadual pemasangan dan tunai 6 minggu. Data disimpan dalam peranti ini sahaja.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eaec",
+  "theme_color": "#111111",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,8 @@
+# Fail salinan data perniagaan: JANGAN sesekali commit
+pantau-projek-*.json
+*.json
+!manifest.webmanifest
+
+# Nota dalaman dan salinan asal versi Claude: kekal dalam komputer sahaja
+NOTA-SAMBUNG.md
+index (*).html
