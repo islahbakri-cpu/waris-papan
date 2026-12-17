@@ -6,3 +6,9 @@ pantau-projek-*.json
 # Nota dalaman dan salinan asal versi Claude: kekal dalam komputer sahaja
 NOTA-SAMBUNG.md
 index (*).html
+
+# Panduan PDF dan gambar sumber
+dokumen/
+
+# Salinan kod sebelum perubahan besar
+sandaran/
